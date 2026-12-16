@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="254" viewBox="0 0 960 254">
+<rect width="960" height="254" rx="20" fill="#101e27"/>
+<g font-family="Arial, sans-serif" fill="#f1faf9">
+<text x="40" y="46" font-size="17" font-weight="bold" letter-spacing="3" fill="#66ecc8">01   /   TRANSPORT</text>
+<text x="40" y="104" font-size="44" font-weight="bold">Fleet Intelligence</text>
+<text x="42" y="149" font-size="23">Dispatch, costs and maintenance</text>
+<text x="42" y="216" font-size="17" font-weight="bold" fill="#66ecc8">NOVADIAMOND   /   SIMULATION</text>
+<rect x="548" y="25" width="384" height="204" rx="18" fill="#19313a"/>
+<path d="M578 69H704Q730 69 730 95V154Q730 181 757 181H898" stroke="#52e1b4" stroke-width="5" fill="none"/>
+<g fill="#52e1b4" stroke="#19313a" stroke-width="5"><circle cx="578" cy="69" r="13"/><circle cx="730" cy="126" r="12"/><circle cx="898" cy="181" r="13"/></g>
+<text x="576" y="145" font-size="45" font-weight="bold">100</text><text x="577" y="175" font-size="19">vehicles</text>
+<text x="758" y="95" font-size="39" font-weight="bold">42,003</text><text x="760" y="124" font-size="19">orders</text>
+</g></svg>

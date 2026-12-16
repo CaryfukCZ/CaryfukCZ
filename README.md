@@ -1,19 +1,32 @@
 ![NovaDiamond Studio — Transport, software and automation](https://raw.githubusercontent.com/CaryfukCZ/CaryfukCZ/main/emerald.svg)
 
-# Martin Klamt
+# Martin Klamt · Founder of NovaDiamond Studio
 
-I founded **NovaDiamond Studio** after working in logistics and transport management in Czechia. I build web tools for questions I used to answer by piecing together spreadsheets, invoices and vehicle records.
+I worked in logistics and transport management in Czechia. Today I build web applications for teams that schedule people, manage vehicles and need to know what a job actually costs.
 
-### Would you take a job at €1.35 per loaded kilometre?
+**[Fleet Intelligence](https://github.com/CaryfukCZ/CaryfukCZ/blob/main/fleet.md)**　 ·　 **[Medical Booking](https://github.com/CaryfukCZ/CaryfukCZ/blob/main/booking.md)**　 ·　 **[Route cost calculator](https://github.com/CaryfukCZ/fleet-cost-lab)**
 
-With 400 loaded kilometres and a 100 km empty return, the sample trip loses **€20**. Cut the empty leg to 20 km and the same quote leaves **€18.40** after the costs entered.
+[![Fleet Intelligence — a simulated year with 100 vehicles and 42,003 orders](https://raw.githubusercontent.com/CaryfukCZ/CaryfukCZ/main/fleet.svg)](https://github.com/CaryfukCZ/CaryfukCZ/blob/main/fleet.md)
 
-**[Explore Fleet Cost Lab →](https://github.com/CaryfukCZ/fleet-cost-lab)** · [See the tests](https://github.com/CaryfukCZ/fleet-cost-lab/blob/main/test.mjs)
+**What did this trip earn after repairs?** Fleet brings dispatch, driver reports, service records and costs together. Managers can trace expenses and see when records are missing. The figures above come from an accelerated test with fictional data.
 
-### What I’m building
+[Explore the transport workflow and test results →](https://github.com/CaryfukCZ/CaryfukCZ/blob/main/fleet.md)
 
-**NovaDiamond Fleet Intelligence** is in development. My goal is to help transport teams see what each vehicle costs, spot idle time and plan service before it disrupts dispatch. Fleet Cost Lab is a separate public example with fictional data.
+[![Medical Booking — an illustrated appointment picker](https://raw.githubusercontent.com/CaryfukCZ/CaryfukCZ/main/booking.svg)](https://github.com/CaryfukCZ/CaryfukCZ/blob/main/booking.md)
 
-I also work on responsive websites and workflow automation. My background includes HELIOS Inuvio, Excel, SharePoint and Power Automate. For web projects I use JavaScript, React and Next.js.
+**What if two patients choose the same time?** A three-step booking demo helps visitors select an appointment and gives practice staff a separate view of reservations. The system checks for overlapping bookings before saving.
 
-**Open to collaboration** on transport software, ERP workflows and web applications. I work in Czech and English. [Start a public discussion about the calculator](https://github.com/CaryfukCZ/fleet-cost-lab/issues/new) using fictional examples only.
+[Explore the booking experience →](https://github.com/CaryfukCZ/CaryfukCZ/blob/main/booking.md)
+
+## Try a calculation
+
+Would you accept **€1.35 per loaded kilometre**? In this example, 100 empty kilometres leave a €20 loss. Shorten the empty leg to 20 km and the same job earns €18.40 after the entered costs.
+
+**[Try Fleet Cost Lab offline](https://github.com/CaryfukCZ/fleet-cost-lab)** · [Inspect the calculation](https://github.com/CaryfukCZ/fleet-cost-lab/blob/main/index.html) · [Read the tests](https://github.com/CaryfukCZ/fleet-cost-lab/blob/main/test.mjs)
+
+## Work with me
+
+I’m open to projects in transport software, appointment scheduling and ERP workflow automation. I work in Czech and English.
+
+**Development** · TypeScript, React, Next.js, PostgreSQL  
+**Operations** · HELIOS Inuvio, Excel, SharePoint, Power Automate
